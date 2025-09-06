@@ -1,0 +1,81 @@
+@startuml InventoryManagementDFD
+!theme plain
+
+' Определение стилей для разных типов элементов
+skinparam rectangle {
+    BackgroundColor<<external>> LightBlue
+    BorderColor<<external>> DarkBlue
+    FontStyle<<external>> bold
+}
+
+skinparam circle {
+    BackgroundColor<<process>> LightGreen  
+    BorderColor<<process>> DarkGreen
+    FontStyle<<process>> bold
+}
+
+skinparam database {
+    BackgroundColor<<datastore>> LightYellow
+    BorderColor<<datastore>> Orange
+    FontStyle<<datastore>> bold
+}
+
+' Внешние сущности (прямоугольники)
+rectangle "🏭\nПоставщики\nмедицинского\nоборудования" as Suppliers <<external>>
+rectangle "👷‍♂️\nСклад\n(3 сотрудника)" as Warehouse <<external>>
+rectangle "👨‍⚕️\nМедицинские\nспециалисты" as Doctors <<external>>
+rectangle "📊\nБизнес-аналитик" as Analyst <<external>>
+
+' Процессы (круги/эллипсы)
+circle "1\nПоступление\nтоваров" as P1 <<process>>
+circle "2\nУчет ТМЦ\nна складе" as P2 <<process>>
+circle "3\nСписание на\nпроцедуры" as P3 <<process>>
+
+' Хранилища данных (базы данных)
+database "D1\n1С:Торговля\nи склад\n(файловый режим)" as D1 <<datastore>>
+database "D2\n1С:Бухгалтерия\nпредприятия" as D2 <<datastore>>
+database "D3\nExcel отчеты\nдля аналитики" as D3 <<datastore>>
+
+' Основные потоки данных
+Suppliers --> P1 : накладные, сертификаты,\nмедицинское оборудование
+P1 --> P2 : документы поступления,\nданные о товарах
+P2 --> D1 : регистрация ТМЦ,\nостатки на складе
+
+' Интеграция с бухгалтерией
+D1 <--> D2 : синхронизация данных,\nстоимостная информация
+
+' Списание материалов
+Doctors --> P3 : заявки на материалы\nдля процедур
+P3 --> D1 : списание ТМЦ,\nданные об использовании
+D1 --> P3 : информация об остатках
+
+' Аналитика и отчетность
+D1 --> Analyst : данные для ABC-анализа
+Analyst --> D3 : отчеты по ТМЦ\nв Excel
+D3 --> Warehouse : аналитические отчеты
+
+' Обратная связь
+P2 --> Suppliers : заказы на пополнение,\nпретензии по качеству
+D1 --> Warehouse : остатки, сроки годности
+
+' Позиционирование элементов
+Suppliers -[hidden]down-> P1
+P1 -[hidden]down-> P2
+P2 -[hidden]down-> P3
+
+D1 -[hidden]right-> D2
+D2 -[hidden]right-> D3
+
+Doctors -[hidden]down-> P3
+
+note top of Suppliers : Поставка медицинского\nоборудования и материалов\n(коммерческая тайна!)
+
+note bottom of D1 : Файловый режим\n1С без сетевой\nзащиты!
+
+note bottom of D2 : Синхронизация\nмежду системами\nможет нарушаться
+
+note right of D3 : Excel файлы\nс коммерческими\nданными на общем диске!
+
+note left of P3 : Связывание медицинских\nданных с коммерческими\nчерез ТМЦ!
+
+@enduml
