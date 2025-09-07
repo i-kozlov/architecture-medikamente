@@ -1,0 +1,69 @@
+@startuml PatientAppointmentDFD
+!theme plain
+
+' Определение стилей для разных типов элементов
+skinparam rectangle {
+    BackgroundColor<<external>> LightBlue
+    BorderColor<<external>> DarkBlue
+    FontStyle<<external>> bold
+}
+
+skinparam circle {
+    BackgroundColor<<process>> LightGreen  
+    BorderColor<<process>> DarkGreen
+    FontStyle<<process>> bold
+}
+
+skinparam database {
+    BackgroundColor<<datastore>> LightYellow
+    BorderColor<<datastore>> Orange
+    FontStyle<<datastore>> bold
+}
+
+' Внешние сущности (прямоугольники)
+rectangle "🧑‍⚕️\nПациент" as Patient <<external>>
+rectangle "👩‍💼\nСотрудник\nресепшена" as Reception <<external>>  
+rectangle "👨‍⚕️\nВрач-\nспециалист" as Doctor <<external>>
+
+' Процессы (круги/эллипсы)
+circle "1\nПрием заявки\nна запись" as P1 <<process>>
+circle "2\nСоздание записи\nв журнале" as P2 <<process>>
+circle "3\nУведомление\nврача" as P3 <<process>>
+
+' Хранилища данных (базы данных)
+database "D1\nExcel файл\nЖурнал записей" as D1 <<datastore>>
+database "D2\nОбщий диск\nМедицинские файлы" as D2 <<datastore>>
+
+' Потоки данных (стрелки с подписями)
+Patient --> P1 : ФИО, дата рождения,\nтелефон, жалобы
+
+P1 --> D1 : ID пациента, контактные данные,\nжелаемое время приема
+P1 --> P2 : данные для записи
+
+D1 --> P2 : текущее расписание врача
+
+P2 --> D1 : обновленная запись
+P2 --> D2 : копия записи  
+P2 --> P3 : информация о новой записи
+
+D1 --> Doctor : список пациентов на день
+P3 --> Doctor : уведомление о записи
+D2 ..> Doctor : доступ к файлам
+
+' Обратная связь
+Doctor --> Reception : подтверждение/изменения
+Reception ..> D1 : обновление статуса
+
+' Позиционирование элементов
+Patient -[hidden]down-> P1
+P1 -[hidden]down-> P2  
+P2 -[hidden]down-> P3
+P3 -[hidden]down-> Doctor
+
+D1 -[hidden]right-> D2
+
+note top of Patient : Источник персональных\nданных и медицинской\nинформации
+note bottom of D1 : Основное хранилище\nданных о записях\n(незашифрованное!)
+note bottom of D2 : Backup и дополнительные\nфайлы (общий доступ!)
+
+@enduml

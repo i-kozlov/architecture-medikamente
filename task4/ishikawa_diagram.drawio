@@ -1,0 +1,244 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.7.17 Chrome/128.0.6613.36 Electron/32.0.1 Safari/537.36" version="24.7.17">
+  <diagram name="Ishikawa Diagram - Migration Bottlenecks" id="ishikawa_migration_final">
+    <mxGraphModel dx="1768" dy="1037" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="main_problem" value="ПОТЕНЦИАЛЬНЫЕ&#xa;УЗКИЕ МЕСТА&#xa;ПРИ МИГРАЦИИ" style="rounded=1;whiteSpace=wrap;html=1;fontSize=18;fontStyle=1;fillColor=#ffcccc;strokeColor=#b85450;strokeWidth=3;" parent="1" vertex="1">
+          <mxGeometry x="1350" y="420" width="350" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="spine" value="" style="endArrow=none;html=1;strokeWidth=5;strokeColor=#000000;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="100" y="480" as="sourcePoint" />
+            <mxPoint x="1350" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="data_bone" value="" style="endArrow=none;html=1;strokeWidth=4;strokeColor=#d6b656;entryX=0.7;entryY=0.92;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" edge="1" target="data_label">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="350" y="480" as="sourcePoint" />
+            <mxPoint x="200" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="data_label" value="ДАННЫЕ" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="70" y="160" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="excel_medical_cards" value="Excel файлы как основа&#xa;медицинской системы" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="10" y="270" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="data_duplication" value="Дублирование данных&#xa;между системами" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="20" y="350" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="no_centralized_storage" value="Отсутствие централизованного&#xa;хранения данных" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="20" y="420" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="software_bone" value="" style="endArrow=none;html=1;strokeWidth=4;strokeColor=#d6b656;" parent="1" edge="1" target="software_label">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="650" y="480" as="sourcePoint" />
+            <mxPoint x="500" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="software_label" value="ПРОГРАММНОЕ&#xa;ОБЕСПЕЧЕНИЕ" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="360" y="170" width="160" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="1c_file_mode" value="1С системы в&#xa;файловом режиме" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="290" y="270" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="no_api" value="Отсутствие API&#xa;для интеграций" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="310" y="330" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="excel_processes" value="Ручные процессы&#xa;в Excel" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="350" y="390" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="integration_bone" value="" style="endArrow=none;html=1;strokeWidth=4;strokeColor=#d6b656;entryX=0.614;entryY=0.96;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" edge="1" target="integration_label">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="950" y="480" as="sourcePoint" />
+            <mxPoint x="800" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="integration_label" value="ИНТЕГРАЦИЯ" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="700" y="170" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="no_lab_integration" value="Отсутствие интеграции&#xa;с лабораториями" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="600" y="250" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="system_isolation" value="Изолированность&#xa;систем" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="620" y="330" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="tcp_unprotected" value="TCP/IP соединения ККМ&#xa;без защиты" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="650" y="390" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="processes_bone" value="" style="endArrow=none;html=1;strokeWidth=4;strokeColor=#82b366;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" parent="1" edge="1" target="processes_label">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="350" y="480" as="sourcePoint" />
+            <mxPoint x="200" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="processes_label" value="ПРОЦЕССЫ" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="110" y="730" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="no_standardization" value="Отсутствие&#xa;стандартизации" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="20" y="520" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="manual_operations" value="Ручные&#xa;операции" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="20" y="580" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="no_audit" value="Отсутствие&#xa;аудита" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="20" y="640" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="security_bone" value="" style="endArrow=none;html=1;strokeWidth=4;strokeColor=#82b366;" parent="1" edge="1" target="security_label">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="650" y="480" as="sourcePoint" />
+            <mxPoint x="500" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="security_label" value="БЕЗОПАСНОСТЬ" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="400" y="720" width="160" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="pii_violations" value="Нарушение требований&#xa;152-ФЗ" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="340" y="520" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="no_encryption" value="Отсутствие&#xa;шифрования" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="320" y="580" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="unsecured_channels" value="Незащищенные каналы&#xa;связи" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="320" y="640" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="personnel_bone" value="" style="endArrow=none;html=1;strokeWidth=3;strokeColor=#9673a6;dashPattern=8 8;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" edge="1" target="personnel_label">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="950" y="480" as="sourcePoint" />
+            <mxPoint x="800" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="personnel_label" value="ПЕРСОНАЛ&#xa;(предположения)" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="750" y="730" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="excel_dependency" value="Привязанность&#xa;к Excel" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=2;" parent="1" vertex="1">
+          <mxGeometry x="640" y="520" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="change_resistance" value="Сопротивление&#xa;изменениям" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=2;" parent="1" vertex="1">
+          <mxGeometry x="620" y="580" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="it_expertise" value="Недостаток&#xa;IT экспертизы" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=2;" parent="1" vertex="1">
+          <mxGeometry x="620" y="640" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="data_line1" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#b85450;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="190" y="300" as="sourcePoint" />
+            <mxPoint x="250" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="data_line2" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#b85450;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="200" y="380" as="sourcePoint" />
+            <mxPoint x="260" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="data_line3" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#b85450;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" edge="1" source="no_centralized_storage">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="200" y="465" as="sourcePoint" />
+            <mxPoint x="290" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="software_line1" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#b85450;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="470" y="300" as="sourcePoint" />
+            <mxPoint x="540" y="335" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="software_line2" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#b85450;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="490" y="350" as="sourcePoint" />
+            <mxPoint x="570" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="software_line3" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#b85450;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" edge="1" source="excel_processes">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="502" y="465" as="sourcePoint" />
+            <mxPoint x="590" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="integration_line1" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#b85450;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="780" y="285" as="sourcePoint" />
+            <mxPoint x="850" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="integration_line2" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#b85450;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="800" y="350" as="sourcePoint" />
+            <mxPoint x="890" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="integration_line3" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#b85450;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" edge="1" source="tcp_unprotected">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="800" y="465" as="sourcePoint" />
+            <mxPoint x="910" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="process_line1" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#b85450;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="200" y="545" as="sourcePoint" />
+            <mxPoint x="290" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="process_line2" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#b85450;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="200" y="605" as="sourcePoint" />
+            <mxPoint x="270" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="process_line3" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#b85450;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="200" y="665" as="sourcePoint" />
+            <mxPoint x="250" y="665" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="security_line1" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#b85450;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" parent="1" edge="1" source="pii_violations">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="500" y="545" as="sourcePoint" />
+            <mxPoint x="580" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="security_line2" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#b85450;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="500" y="605" as="sourcePoint" />
+            <mxPoint x="560" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="security_line3" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#b85450;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="500" y="665" as="sourcePoint" />
+            <mxPoint x="530" y="665" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="personnel_line1" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#9673a6;dashPattern=6 6;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="820" y="550" as="sourcePoint" />
+            <mxPoint x="900" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="personnel_line2" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#9673a6;dashPattern=6 6;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="800" y="605" as="sourcePoint" />
+            <mxPoint x="880" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="personnel_line3" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#9673a6;dashPattern=6 6;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="800" y="665" as="sourcePoint" />
+            <mxPoint x="860" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="title" value="ДИАГРАММА ИСИКАВЫ" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;fontStyle=1;fillColor=none;strokeColor=none;align=center;" parent="1" vertex="1">
+          <mxGeometry x="600" y="50" width="400" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Потенциальные узкие места при миграции системы «Медикаменте»" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fillColor=none;strokeColor=none;align=center;fontStyle=2;" parent="1" vertex="1">
+          <mxGeometry x="400" y="90" width="700" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="УСЛОВНЫЕ ОБОЗНАЧЕНИЯ:&#xa;&#xa;🔴 Проблемы из исходных данных (case.md, Task 1)&#xa;🟣 Предположения (не подтверждены данными)&#xa;&#xa;Категории основаны на разделе &quot;Анализ узких мест по категориям&quot;" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#f8f8f8;strokeColor=#666666;align=left;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="1050" y="150" width="400" height="150" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
